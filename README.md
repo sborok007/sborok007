@@ -9,7 +9,7 @@ I am a Real Time Analyst with a background in law, currently upskilling myself t
 - Power BI
 
 ## My Projects
-- [Bike Sales Dashboard](......)
+- [Bike Sales Dashboard](https://github.com/sborok007/bike-sales-dashboard)
 
 ## Currently Learning
 - Advanced SQL

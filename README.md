@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Solomon
 
-<!--
-**sborok007/sborok007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Real Time Analyst with a background in law, currently upskilling myself to make a transition into the data field.
 
-Here are some ideas to get you started:
+## Tools I work with
+- Microsoft Excel
+- Google Sheets
+- SQL
+- Power BI
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## My Projects
+- [Bike Sales Dashboard](......)
+
+## Currently Learning
+- Advanced SQL
+- Power BI
+- Tableau
+
+## Let's connect!
+[Linkedin](https://www.linkedin.com/in/solomon-borokinni-1b6ba5235/)
